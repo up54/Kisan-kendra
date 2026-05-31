@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.kisankendra.app-debug-10:/drawable_ic_launcher.xml.flat",
+        "source": "com.kisankendra.app-main-12:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.kisankendra.app-debug-10:/xml_file_paths.xml.flat",
+        "source": "com.kisankendra.app-main-12:/xml/file_paths.xml"
+    }
+]
